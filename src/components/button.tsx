@@ -1,0 +1,3 @@
+import { Button } from 'antd';
+
+<Button type="primary">Primary Button</Button>
